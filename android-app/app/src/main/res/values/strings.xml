@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AdSkip Pro</string>
+    <string name="accessibility_service_label">AdSkip Pro YouTube Ad Helper</string>
+    <string name="accessibility_service_description">Detects YouTube Skip buttons, overlay banner close buttons, and active ad indicators to automatically skip or mute ads.</string>
+    <string name="status_active">Accessibility Service Active</string>
+    <string name="status_inactive">Accessibility Permission Needed</string>
+    <string name="status_paused">Ad Skipping Paused</string>
+    <string name="btn_open_accessibility">Enable Accessibility Service</string>
+    <string name="btn_accessibility_settings">Accessibility Settings</string>
+    <string name="btn_reset_stats">Reset Stats</string>
+</resources>

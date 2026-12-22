@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdSkip Pro for YouTube</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 4 15 12 5 20 5 4"></polygon>
+            <line x1="19" y1="5" x2="19" y2="19"></line>
+          </svg>
+        </div>
+        <div>
+          <h1>AdSkip Pro</h1>
+          <span class="subtitle" id="statusLabel">Active on YouTube</span>
+        </div>
+      </div>
+      <label class="switch" aria-label="Enable AdSkip Pro">
+        <input type="checkbox" id="enabledToggle" checked />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-value" id="adsSkipped">0</div>
+        <div class="stat-label">Ads Skipped</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="bannersDismissed">0</div>
+        <div class="stat-label">Banners Closed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="timeSaved">0s</div>
+        <div class="stat-label">Time Saved</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="control-row">
+        <div class="control-info">
+          <span class="control-title">Auto-Click Skip Button</span>
+          <span class="control-desc">Skips video ads as soon as Skip appears</span>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="autoSkipToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="control-row">
+        <div class="control-info">
+          <span class="control-title">Mute &amp; Fast-Forward Ads</span>
+          <span class="control-desc">Mutes audio &amp; speeds through unskippable ads</span>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="muteFastForwardToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="control-row speed-row" id="speedRow">
+        <div class="control-info">
+          <span class="control-title">Fast-Forward Speed</span>
+          <span class="control-desc">Playback rate during unskippable ads</span>
+        </div>
+        <select id="speedSelect" aria-label="Fast-Forward Speed">
+          <option value="4">4x</option>
+          <option value="8">8x</option>
+          <option value="16" selected>16x</option>
+        </select>
+      </div>
+
+      <div class="control-row">
+        <div class="control-info">
+          <span class="control-title">Dismiss Overlay Banners</span>
+          <span class="control-desc">Closes in-player &amp; promo banner ads</span>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="dismissBannersToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span class="muted-stat">Unskippable muted: <strong id="adsMuted">0</strong></span>
+      <button id="resetStatsBtn" class="reset-btn" type="button">Reset Stats</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
