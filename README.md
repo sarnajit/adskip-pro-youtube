@@ -1,4 +1,4 @@
-# AdSkip Pro for YouTube (Browser Extension + Android App)
+# AdSkip Pro for YouTube (Browser Extension + Android App)By Sarnajit Yurembam
 
 A two-platform YouTube ad-skipper suite featuring:
 1. **Browser Extension (Manifest V3)** for Chrome, Edge, Brave, and Opera.
